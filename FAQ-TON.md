@@ -2,11 +2,13 @@
   - [Common](#common)
     - [What about exchanges? I want to buy some Grams now.](#what-about-exchanges-i-want-to-buy-some-grams-now)
     - [Will current test Grams be real in the future? Can I use them?](#will-current-test-grams-be-real-in-the-future-can-i-use-them)
+
   - [Testing and Development](#testing-and-development)
     - [Is https://test.ton.org/download an official resource?](#is-httpstesttonorgdownload-an-official-resource)
     - [Why source code is in two places: https://test.ton.org/downloads and on GitHub?](#why-source-code-is-in-two-places-httpstesttonorgdownloads-and-on-github)
     - [How can I create an account and get free Grams?](how-can-i-create-an-account-and-get-free-grams)
     - [How much can I get from free Gram services?](#how-much-can-i-get-from-free-gram-services)
+    - [Where can I found documentation of all the API supported by full nodes?](where-can-i-found-documentation-of-all-the-api-supported-by-full-nodes)
 
 - [Errors and problems](#errors-and-problems)
     - [Error "dyld: Library not loaded: /usr/local/lib/libgflags.2.dylib"](#error-dyld-library-not-loaded-usrlocalliblibgflags2dylib)
@@ -39,6 +41,9 @@
 
 #### How much can I get from free Gram services?
 > You can get as many as wishes.
+
+#### Where can I found documentation of all the API supported by full nodes?
+> You can find it in [TON Whitepaper](https://test.ton.org/ton.pdf).
 
 ## Errors and problems
 #### Error "dyld: Library not loaded: /usr/local/lib/libgflags.2.dylib"
